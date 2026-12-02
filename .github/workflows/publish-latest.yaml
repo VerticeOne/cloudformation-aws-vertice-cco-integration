@@ -11,7 +11,7 @@ run-name: Publish template ${{ inputs.tag }} as latest
 
 jobs:
   build:
-    runs-on: ubuntu-latest
+    runs-on: eks-small
     env:
       S3_PREFIX: s3://vertice-cco-cloudformation-templates/vertice-governance
     permissions:
